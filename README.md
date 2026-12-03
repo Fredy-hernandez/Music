@@ -150,7 +150,7 @@ Durante la implementación se ajustó la interfaz gráfica de PySide6 a **Tkinte
 
 1. Clonar el repositorio:
    ```bash
-   git clone [https://github.com/USUARIO/gestor-musica-local.git](https://github.com/USUARIO/gestor-musica-local.git)
+   git clone [https://github.com/Fredy-hernandez/Music.git](https://github.com/Fredy-hernandez/Music.git)
    cd gestor-musica-local
    ```
 2. *(Opcional, recomendado para lectura/escritura completa de etiquetas ID3/FLAC/M4A/OGG)* Instalar `mutagen`:
